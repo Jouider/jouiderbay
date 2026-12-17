@@ -286,6 +286,25 @@ export const guideContent: GuideContent = {
       ],
       tips: [{ fr: 'Au départ, remettez-la dans son porte-carte.', en: 'When you leave, put it back in its holder.' }],
     },
+    {
+      id: 'serrure',
+      room: 'pratique',
+      title: { fr: 'Serrure connectée', en: 'Smart lock' },
+      video: { src: 'videos/serrure.mp4', duration: 11 },
+      poster: { src: 'posters/serrure.jpg', width: 360, height: 640 },
+      steps: [
+        {
+          fr: 'Tapez sur le clavier le code reçu 24\u00a0h avant votre arrivée.',
+          en: 'On the keypad, enter the code you received 24 hours before arrival.',
+        },
+        { fr: 'Appuyez ensuite sur #.', en: 'Then press #.' },
+        {
+          fr: 'Quand le cercle passe au vert, ouvrez la porte.',
+          en: 'When the ring turns green, open the door.',
+        },
+      ],
+      tips: [],
+    },
   ],
   departure: {
     steps: [
